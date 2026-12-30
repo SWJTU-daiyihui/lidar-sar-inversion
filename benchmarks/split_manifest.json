@@ -1,0 +1,308 @@
+{
+  "dataset": "BioMassters-100",
+  "source_url": "https://huggingface.co/datasets/robmarkcole/BioMassters-100/resolve/main/BioMassters-100.zip",
+  "expected_sha256": "49217bff0f803ab1f9b31e336ad8ef2c9c23a1a093d1e8382af5dfdb1fffb70a",
+  "pixel_resolution_m": 10.0,
+  "seed": 2026,
+  "zero_overlap_verified": true,
+  "splits": {
+    "train": {
+      "num_chips": 60,
+      "chip_ids": [
+        "00fd0698",
+        "03f27ce1",
+        "0bac0847",
+        "11b305f0",
+        "15623d55",
+        "1b529f31",
+        "1cd4956a",
+        "1da8bab2",
+        "28766ac6",
+        "39eb83f4",
+        "3e0e7471",
+        "3eb6d001",
+        "49f00d7b",
+        "4a6e2db9",
+        "4f631724",
+        "50b6ca9d",
+        "56d2f4cc",
+        "5893017e",
+        "5a4a5f4f",
+        "5b079b0d",
+        "5d4aabd5",
+        "64654687",
+        "649cdb41",
+        "6558c513",
+        "67267a49",
+        "6d7423ac",
+        "717b1c7f",
+        "733bba00",
+        "7b536ea8",
+        "7d6a41c8",
+        "84f04edc",
+        "865cbfe3",
+        "866b66e1",
+        "889b16b4",
+        "88dc2bb6",
+        "8bb8d991",
+        "8d7e6238",
+        "8f59ce71",
+        "92289d5a",
+        "9537ee4f",
+        "9aa61443",
+        "9b8b32cf",
+        "9d9fd8ff",
+        "a427552b",
+        "a915be02",
+        "ac15a81a",
+        "ae6be1e8",
+        "c0f4b2c7",
+        "cb3be779",
+        "d60bf064",
+        "d69480ac",
+        "e1d356a1",
+        "e37fc744",
+        "e4f683a7",
+        "e9e44943",
+        "eeb02f3f",
+        "f4cdf377",
+        "fae22136",
+        "fb439383",
+        "fe7d3bf3"
+      ],
+      "num_valid_pixels": 3932160,
+      "area_ha_at_10m_gsd": 39321.6,
+      "agb_distribution_mg_ha": {
+        "mean": 69.29,
+        "std": 77.487,
+        "min": 0.0,
+        "p25": 0.0,
+        "p50": 52.7,
+        "p75": 109.26,
+        "p90": 169.65,
+        "p99": 315.37,
+        "max": 6083.78
+      },
+      "agb_strata": [
+        {
+          "stratum": "0-50",
+          "pixel_count": 1921987,
+          "pixel_fraction": 0.48879
+        },
+        {
+          "stratum": "50-100",
+          "pixel_count": 884711,
+          "pixel_fraction": 0.22499
+        },
+        {
+          "stratum": "100-150",
+          "pixel_count": 597440,
+          "pixel_fraction": 0.15194
+        },
+        {
+          "stratum": "150-250",
+          "pixel_count": 411129,
+          "pixel_fraction": 0.10456
+        },
+        {
+          "stratum": ">=250",
+          "pixel_count": 116893,
+          "pixel_fraction": 0.02973
+        }
+      ],
+      "mean_s2_clear_pixel_fraction": 0.6999,
+      "mean_s1_valid_pixel_fraction": 0.95,
+      "native_missing_s2_months": {
+        "mean": 2.08,
+        "min": 0,
+        "max": 7
+      }
+    },
+    "val": {
+      "num_chips": 16,
+      "chip_ids": [
+        "1b9eb19c",
+        "1d9b9f68",
+        "289918cd",
+        "2a2f47ff",
+        "47f80ee5",
+        "77b7f2fb",
+        "b4d9dfcc",
+        "c7163421",
+        "c877de97",
+        "cd39da33",
+        "ce2c7ff5",
+        "dd81bc49",
+        "eaa8325b",
+        "ed5ff212",
+        "f0335851",
+        "fd98d127"
+      ],
+      "num_valid_pixels": 1048576,
+      "area_ha_at_10m_gsd": 10485.76,
+      "agb_distribution_mg_ha": {
+        "mean": 70.313,
+        "std": 73.083,
+        "min": 0.0,
+        "p25": 5.45,
+        "p50": 55.95,
+        "p75": 107.13,
+        "p90": 164.42,
+        "p99": 317.4,
+        "max": 2620.82
+      },
+      "agb_strata": [
+        {
+          "stratum": "0-50",
+          "pixel_count": 493311,
+          "pixel_fraction": 0.47046
+        },
+        {
+          "stratum": "50-100",
+          "pixel_count": 261894,
+          "pixel_fraction": 0.24976
+        },
+        {
+          "stratum": "100-150",
+          "pixel_count": 161033,
+          "pixel_fraction": 0.15357
+        },
+        {
+          "stratum": "150-250",
+          "pixel_count": 102734,
+          "pixel_fraction": 0.09797
+        },
+        {
+          "stratum": ">=250",
+          "pixel_count": 29604,
+          "pixel_fraction": 0.02823
+        }
+      ],
+      "mean_s2_clear_pixel_fraction": 0.6969,
+      "mean_s1_valid_pixel_fraction": 0.9036,
+      "native_missing_s2_months": {
+        "mean": 2.38,
+        "min": 0,
+        "max": 7
+      }
+    },
+    "test": {
+      "num_chips": 24,
+      "chip_ids": [
+        "01f808cb",
+        "04b4be2b",
+        "0900eb2a",
+        "0c3f4504",
+        "0e2d6a7a",
+        "1103ea59",
+        "1f4ad3ad",
+        "2d0030ab",
+        "3109539c",
+        "37da1fe7",
+        "40653396",
+        "65b8f29f",
+        "6dff186b",
+        "7af217db",
+        "803d4dbf",
+        "94e7167d",
+        "b3ea7a9a",
+        "b8404795",
+        "ce1224b1",
+        "d34e90a6",
+        "d44e9572",
+        "de3bd478",
+        "e5f9dd8f",
+        "e93c6e04"
+      ],
+      "num_valid_pixels": 1572864,
+      "area_ha_at_10m_gsd": 15728.64,
+      "agb_distribution_mg_ha": {
+        "mean": 58.243,
+        "std": 72.189,
+        "min": 0.0,
+        "p25": 0.0,
+        "p50": 36.85,
+        "p75": 89.33,
+        "p90": 149.7,
+        "p99": 309.09,
+        "max": 7773.3
+      },
+      "agb_strata": [
+        {
+          "stratum": "0-50",
+          "pixel_count": 890289,
+          "pixel_fraction": 0.56603
+        },
+        {
+          "stratum": "50-100",
+          "pixel_count": 348958,
+          "pixel_fraction": 0.22186
+        },
+        {
+          "stratum": "100-150",
+          "pixel_count": 177007,
+          "pixel_fraction": 0.11254
+        },
+        {
+          "stratum": "150-250",
+          "pixel_count": 115917,
+          "pixel_fraction": 0.0737
+        },
+        {
+          "stratum": ">=250",
+          "pixel_count": 40693,
+          "pixel_fraction": 0.02587
+        }
+      ],
+      "mean_s2_clear_pixel_fraction": 0.8042,
+      "mean_s1_valid_pixel_fraction": 0.9358,
+      "native_missing_s2_months": {
+        "mean": 1.38,
+        "min": 0,
+        "max": 3
+      }
+    }
+  },
+  "train_only_normalizer": {
+    "is_fitted": true,
+    "s1_mean": [
+      -11.35330867767334,
+      -17.884532928466797,
+      -11.042510986328125,
+      -17.421171188354492
+    ],
+    "s1_std": [
+      3.1869585514068604,
+      4.262377738952637,
+      3.92490553855896,
+      5.552751064300537
+    ],
+    "s2_mean": [
+      0.12433146685361862,
+      0.1273653358221054,
+      0.1257859468460083,
+      0.15829896926879883,
+      0.223745658993721,
+      0.23860077559947968,
+      0.25373607873916626,
+      0.2504587769508362,
+      0.09241344779729843,
+      0.05754146724939346
+    ],
+    "s2_std": [
+      0.2196519374847412,
+      0.2064121812582016,
+      0.2154151052236557,
+      0.21534563601016998,
+      0.20127630233764648,
+      0.19214503467082977,
+      0.20142021775245667,
+      0.1860228031873703,
+      0.07231923937797546,
+      0.048953406512737274
+    ],
+    "num_train_chips": 60,
+    "s1_valid_pixel_count": 179306496,
+    "s2_valid_pixel_count": 33024978
+  }
+}
